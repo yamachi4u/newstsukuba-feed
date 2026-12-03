@@ -5,7 +5,7 @@
 <link>https://newstsukuba.jp/</link>
 <language>ja-jp</language>
 <description>NEWSつくばのポッドキャストです。</description>
-<lastBuildDate>Wed, 02 Dec 2026 02:03:15 GMT</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 02:03:15 GMT</lastBuildDate>
 <itunes:author>NEWSつくば</itunes:author>
 <itunes:summary>NEWSつくばのポッドキャストです。</itunes:summary>
 <itunes:owner>
@@ -1637,6 +1637,26 @@ VR体験などで認知の不思議に迫る　日本国際学園大で学園祭
 保護者らのメルアド1万6570件が漏えい　つくば市のアプリ利用者　不正アクセス受け]]></description>
   <itunes:duration>Sat Dec 30 1899 12:37:00 GMT+0900 (Japan Standard Time)</itunes:duration>
   <itunes:episode>90</itunes:episode>
+  <itunes:season>1</itunes:season>
+  <itunes:explicit>no</itunes:explicit>
+</item>
+<item>
+  <title>26年11月23日から26年11月30日掲載「市、事業者、住民の3者協議会立ち上げへ　大穂のデータセンター問題でつくば市」「広東料理店とカフェテリア形式の食堂オープン　つくば駅前ビル別棟」ほか</title>
+  <guid isPermaLink="false">https://newstsukuba.jp/news/wp-content/uploads/2026/12/20261202_podcast.mp3</guid>
+  <pubDate>Wed, 02 Dec 2026 10:44:42 GMT</pubDate>
+  <enclosure url="https://newstsukuba.jp/news/wp-content/uploads/2026/12/20261202_podcast.mp3" type="audio/mpeg" />
+  <description><![CDATA[このポッドキャストは茨城県つくば・土浦地域で活動するウェブメディアNEWSつくばのポッドキャストです。今回配信するタイトルは下記のとおりです。:
+市、事業者、住民の3者協議会立ち上げへ　大穂のデータセンター問題でつくば市
+広東料理店とカフェテリア形式の食堂オープン　つくば駅前ビル別棟
+日本科学者会議茨城が市長に提言書「科学的根拠に基づき住民の安心・安全確保を」【つくばに国内最大級のデータセンター】　
+不適正額9事案5670万円、市の損害2520万円に　生活保護行政問題でつくば市が最終報告
+生活保護返還決定者308人の氏名を漏えい　情報開示文書で　つくば市
+オープンハウス型始まる　住民「これでは説明会でなくパネル展示会」【つくばに国内最大級のデータセンター】
+第2回講演会は12/13「都市型データセンターあり方検討会」の伊瀬洋昭さん
+「情報出てこない、心配するしかない」参加者が意見【データセンターを議論しよう1】下
+「公害防止協定のように数値目標、常時モニタリング、緊急時規定を」歌川学さん【データセンターを議論しよう1】上]]></description>
+  <itunes:duration>Sat Dec 30 1899 16:23:00 GMT+0900 (Japan Standard Time)</itunes:duration>
+  <itunes:episode>91</itunes:episode>
   <itunes:season>1</itunes:season>
   <itunes:explicit>no</itunes:explicit>
 </item>
