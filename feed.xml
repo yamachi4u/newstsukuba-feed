@@ -5,7 +5,7 @@
 <link>https://newstsukuba.jp/</link>
 <language>ja-jp</language>
 <description>NEWSつくばのポッドキャストです。</description>
-<lastBuildDate>Wed, 30 Dec 2026 02:03:12 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 02:03:11 GMT</lastBuildDate>
 <itunes:author>NEWSつくば</itunes:author>
 <itunes:summary>NEWSつくばのポッドキャストです。</itunes:summary>
 <itunes:owner>
@@ -1733,6 +1733,21 @@ T.S BUILにイルミネーション　つくば駅前
 子供たちが筑波大生とアート体験　スタジオ&#8217;S]]></description>
   <itunes:duration>Sat Dec 30 1899 13:20:00 GMT+0900 (Japan Standard Time)</itunes:duration>
   <itunes:episode>94</itunes:episode>
+  <itunes:season>1</itunes:season>
+  <itunes:explicit>no</itunes:explicit>
+</item>
+<item>
+  <title>26年12月21日から26年12月28日掲載「血圧計2台を寄贈　筑波交流センターに設置　つくば山水亭」「過去最多 7選手がプロへ　筑波大蹴球部」ほか</title>
+  <guid isPermaLink="false">https://newstsukuba.jp/news/wp-content/uploads/2026/12/20261230_podcast.mp3</guid>
+  <pubDate>Wed, 30 Dec 2026 10:43:10 GMT</pubDate>
+  <enclosure url="https://newstsukuba.jp/news/wp-content/uploads/2026/12/20261230_podcast.mp3" type="audio/mpeg" />
+  <description><![CDATA[このポッドキャストは茨城県つくば・土浦地域で活動するウェブメディアNEWSつくばのポッドキャストです。今回配信するタイトルは下記のとおりです。:
+血圧計2台を寄贈　筑波交流センターに設置　つくば山水亭
+過去最多 7選手がプロへ　筑波大蹴球部
+留学生らが歌や踊り、民族衣装を披露　山水亭で文化祭　日本つくば国際語学院
+3者協議へ　準備会スタート　つくば市データセンター問題]]></description>
+  <itunes:duration>Sat Dec 30 1899 05:58:00 GMT+0900 (Japan Standard Time)</itunes:duration>
+  <itunes:episode>95</itunes:episode>
   <itunes:season>1</itunes:season>
   <itunes:explicit>no</itunes:explicit>
 </item>
